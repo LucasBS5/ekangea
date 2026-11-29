@@ -449,4 +449,3 @@ footer a:hover{ text-shadow: var(--brillo-texto-fuerte); }
 /* Puntos de activación */
 .activacion .circle{ box-shadow: var(--brillo-suave); }
 .punto:hover .circle{ box-shadow: var(--brillo-fuerte); }
-f
