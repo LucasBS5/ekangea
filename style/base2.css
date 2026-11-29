@@ -3,6 +3,7 @@
     src: url('../fonts/typogama-ahsing.otf') format('opentype');
     font-weight: 400;
     font-style: normal;
+    font-display: block;
 }
 
 @font-face{
@@ -226,6 +227,7 @@ body::-webkit-scrollbar-thumb {
 }
 
 .font_footer{
+    padding: 1rem;
     font-family: var(--font-body);
     font-size: 1rem;
 }
@@ -273,7 +275,7 @@ body::-webkit-scrollbar-thumb {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 1rem;
+    /* gap: 1rem; */
 }
 
 .section__title{
