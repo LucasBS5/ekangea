@@ -175,6 +175,16 @@
 
 .modal-enlace:hover { background: var(--modal-acento); color: #0b1226; }
 
+.modal-enlace-web{
+    font-weight: 100;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 999px;
+    transition: .3s;
+}
+
+.modal-enlace-web:hover { text-decoration: underline; text-shadow: 0 0 5px var(--color-text-muted); color: var(--color-font-body); }
+
 /* ---------- Lightbox (imagen ampliada) ---------- */
 
 .lightbox {
