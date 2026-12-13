@@ -203,7 +203,7 @@ body::-webkit-scrollbar-thumb {
 
 .font-title{
     font-family:var(--font-title);
-    font-size: 6rem;
+    font-size: 9rem;
     background-image: linear-gradient(to right, #009EE2, #941B80,  #E5007E, #F29100);
     color: #f5f5f7;
     -webkit-background-clip: text;
@@ -219,7 +219,7 @@ body::-webkit-scrollbar-thumb {
     font-feature-settings: "liga" 0, "dlig" 0, "calt" 0, "swsh" 0;
     letter-spacing: 0.02em;
     line-height: 2;
-    padding:0.5rem;
+    padding-right:0.9rem;
 }
 
 .font-title h1{
